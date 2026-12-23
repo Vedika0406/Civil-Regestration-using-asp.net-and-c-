@@ -1,0 +1,255 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Customer.master.cs" Inherits="Customer_Customer" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <style type="text/css">
+        .auto-style1 {
+            width: 100%;
+        }
+        .auto-style2 {
+            color: #FFFFFF;
+        }
+        .auto-style3 {
+            width: 283px;
+        }
+        .auto-style4 {
+            width: 611px;
+        }
+        .auto-style5 {
+            width: 1632px;
+        }
+        .auto-style6 {
+            color: #000000;
+            font-size: xx-large;
+            width: 216px;
+        }
+        .auto-style7 {
+            width: 126px;
+        }
+        .auto-style8 {
+            width: 70px;
+        }
+        .auto-style9 {
+            width: 4px;
+        }
+        .auto-style12 {
+            width: 206px;
+            text-align: left;
+        }
+        .auto-style13 {
+            width: 207px;
+            font-size: medium;
+        }
+        .auto-style14 {
+            width: 193px;
+        }
+        .auto-style15 {
+            font-size: large;
+        }
+        .auto-style17 {
+            width: 205px;
+            color: #FFFFFF;
+        }
+        .auto-style18 {
+            color: #FFFFFF;
+            font-size: x-large;
+        }
+        .auto-style19 {
+            color: #FFFFFF;
+            font-size: xx-large;
+            width: 203px;
+        }
+        .auto-style20 {
+            width: 196px;
+        }
+        .auto-style21 {
+            color: #FFFFFF;
+            width: 232px;
+        }
+        .auto-style23 {
+            color: #FFFFFF;
+            width: 107px;
+        }
+        .auto-style24 {
+            color: #FFFFFF;
+            width: 28px;
+        }
+        .auto-style25 {
+            width: 195px;
+        }
+        .auto-style26 {
+            width: 63px;
+        }
+        .auto-style27 {
+            width: 150px;
+        }
+        .auto-style28 {
+            width: 141px;
+        }
+    </style>
+    <link href="../Content/bootstrap.min.css" rel="stylesheet" />
+</head>
+<body>
+    <form id="form1" runat="server">
+        <table align="center" cellpadding="0" cellspacing="0" class="auto-style1" style="font-family: 'Microsoft YaHei UI'">
+            <tr>
+                <td colspan="9" class="" >
+                    <table align="center" class="auto-style33">
+                        <tr>
+                            <td style="background-color: #00254A; color: #FFFFFF;" class="auto-style5">&nbsp;&nbsp;<span class="auto-style13">OFFICIAL RECORDS &amp; LIFE EVENTS</span></td>
+                            <td style="background-color: #00254A">
+                                <br class="auto-style2" />
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                                <br class="auto-style2" />
+                            </td>
+                            <td style="background-color: #00254A" class="auto-style24">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                            <td style="background-color: #00254A; color: #FFFFFF;" class="auto-style31">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;</td>
+                            <td style="background-color: #00254A" class="auto-style27">
+                                <asp:Image ID="Image4" runat="server" Height="20px" ImageUrl="~/Image/icons8-phone-24.png" Width="24px" CssClass="auto-style2" />
+                            </td>
+                            <td style="background-color: #00254A; " class="auto-style23">7058569850</td>
+                            <td style="background-color: #00254A" class="auto-style2">
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;</td>
+                            <td style="background-color: #00254A; " class="auto-style2">
+                                <asp:Image ID="Image5" runat="server"  Height="20px" ImageUrl="~/Image/icons8-email-24.png" Width="20px"  />
+                            </td>
+                            <td style="background-color: #00254A" class="auto-style21">vedikapatil0406@gmail.com</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="auto-style37">
+                    <table align="center" class="auto-style1">
+                        <tr>
+                            <td class="auto-style8">
+                                <asp:Image ID="Image1" runat="server" Height="60px" ImageUrl="~/Image/Logo.jpeg" Width="60px" />
+                            </td>
+                            <td class="auto-style6">Civil Registry</td>
+                            <td class="auto-style26"></td>
+                            <td class="auto-style4" style="font-family: 'Microsoft YaHei UI'">
+                    <asp:Menu ID="Menu1" runat="server" ForeColor="Black" Orientation="Horizontal" RenderingMode="Table" Width="98%" Height="31px" CssClass="auto-style15">
+                        <DynamicMenuItemStyle BackColor="White" ForeColor="Black" />
+                        <Items>
+                            <asp:MenuItem Text="Home" Value="Home" NavigateUrl="~/Customer/Home.aspx"></asp:MenuItem>
+                            <asp:MenuItem Text="Edit Profile" Value="Edit Profile" NavigateUrl="~/Customer/Edit Profile.aspx"></asp:MenuItem>
+                            <asp:MenuItem Text="Certificate" Value="Certificate">
+                                <asp:MenuItem NavigateUrl="~/Customer/BirthOutput.aspx" Text="Birth Certificate" Value="Birth Certificate"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/Customer/DeathOutput.aspx" Text="Death Certificate" Value="Death Certificate"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/Customer/AadharOutput.aspx" Text="Aadhar Card" Value="Aadhar Card"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/Customer/PancardOutput.aspx" Text="PAN Card" Value="PAN Card"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/Customer/VoterIdOutput.aspx" Text="Voter ID" Value="Voter ID"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/Customer/MarriageOutput.aspx" Text="Marriage Certificate" Value="Marriage"></asp:MenuItem>
+                            </asp:MenuItem>
+                            <asp:MenuItem Text="Feedback" Value="Feedback" NavigateUrl="~/Customer/Feedback.aspx"></asp:MenuItem>
+                            <asp:MenuItem Text="Form" Value="Form">
+                                <asp:MenuItem NavigateUrl="~/Customer/Aadhar.aspx" Text="Aadhar Card" Value="Aadhar Card"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/Customer/BirthCertificate.aspx" Text="Birth Certificate" Value="Birth Certificate"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/Customer/DeathCertificate.aspx" Text="Death Certificate" Value="Death Certificate"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/Customer/MarriageCertificate.aspx" Text="Marriage Certificate" Value="Marriage Certificate"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/Customer/Pancard.aspx" Text="PAN Card" Value="PAN Card"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/Customer/VoterId.aspx" Text="Voter ID" Value="Voter ID"></asp:MenuItem>
+                            </asp:MenuItem>
+                        </Items>
+                    </asp:Menu>
+                            </td>
+                            <td>&nbsp;</td>
+                            <td>&nbsp;</td>
+                            <td class="auto-style14">
+                                <table align="center" class="auto-style1">
+                                    <tr>
+                                        <td>
+                                            &nbsp;&nbsp;</td>
+                                        <td>
+                                            &nbsp;</td>
+                                        <td>
+                                            <asp:Image ID="Image3" runat="server" Height="30px" ImageUrl="~/Image/icons8-logout-48.png" Width="30px" />
+                                        </td>
+                                        <td><span class="auto-style3">
+                                            <asp:HyperLink ID="HyperLink2" runat="server" NavigateUrl="~/Customer/Log Out.aspx">Log Out</asp:HyperLink>
+                                            </span></td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td class="auto-style9">&nbsp;</td>
+                            <td class="auto-style28"><span class="auto-style3">Welcome&nbsp; </span> <asp:Label ID="Label1" runat="server" CssClass="auto-style3"></asp:Label>
+                            </td>
+                            <td>&nbsp;</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="auto-style37">
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                    </asp:ContentPlaceHolder>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="" style="background-color: #00254A" class="auto-style37">
+                    <table align="center" cellpadding="4" class="">
+                        <tr>
+                            <td class="auto-style20" style="background-color: #00254A">
+                                <div class="auto-style19">
+                                    Civil Registry</div>
+                                <hr class="auto-style25" style="color: #FFFFFF" />
+                            </td>
+                            <td style="background-color: #00254A">&nbsp;&nbsp; &nbsp;</td>
+                            <td class="auto-style40" style="background-color: #00254A">
+                                <div class="auto-style18">
+                                    Quick links
+                                </div>
+                                <hr class="auto-style12" style="color: #FFFFFF" />
+                            </td>
+                            <td style="background-color: #00254A" class="auto-style43">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
+                            <td style="background-color: #00254A" class="auto-style38">&nbsp;</td>
+                            <td style="background-color: #00254A">&nbsp;</td>
+                        </tr>
+                        <tr>
+                            <td colspan="2" rowspan="3" style="background-color: #00254A"><span class="auto-style17">Civil Registry keeps your important records safe.</span><br class="auto-style17" />
+                                <span class="auto-style17">It helps citizens get official documents easily.
+                                </span>
+                                <br class="auto-style17" />
+                                <span class="auto-style17">Civil Registry records life events like birth and Marriage</span><br class="auto-style17" />
+                                <span class="auto-style17">It supports smooth and organized public services.</span></td>
+                            <td style="background-color: #00254A"><asp:HyperLink ID="HyperLink3" runat="server" ForeColor="White" NavigateUrl="~/Customer/Home.aspx" Style="text-decoration:none;" CssClass="auto-style11">Home</asp:HyperLink>
+                            </td>
+                            <td class="auto-style42" style="background-color: #00254A">
+                            </td>
+                            <td colspan="2" rowspan="6" style="background-color: #00254A" class="auto-style7"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3818.2989790516053!2d74.5762304!3d16.8610984!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc11926a4c0fced%3A0x7cdf205e0ed11e1!2sCompcare%20Software%20Programming%20Training%20Institute!5e0!3m2!1sen!2sin!4v1764397452826!5m2!1sen!2sin" style="border:0;"allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" height="200" width="500"></iframe></td>
+                        </tr>
+                        <tr>
+                            <td class="auto-style40" style="background-color: #00254A">
+                                <asp:HyperLink ID="HyperLink4" runat="server" ForeColor="White" NavigateUrl="~/Customer/Edit Profile.aspx" Style="text-decoration:none;" Width="248px">Edit Profile</asp:HyperLink>
+                            </td>
+                            <td style="background-color: #00254A" class="auto-style43">&nbsp;</td>
+                        </tr>
+                        <tr>
+                            <td class="auto-style40" style="background-color: #00254A">
+                                <asp:HyperLink ID="HyperLink5" runat="server" ForeColor="White" NavigateUrl="~/Customer/Certificate.aspx" Style="text-decoration:none;">Certificate</asp:HyperLink>
+                            </td>
+                            <td style="background-color: #00254A" class="auto-style43">&nbsp;</td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #00254A" class="auto-style20">&nbsp;</td>
+                            <td style="background-color: #00254A">&nbsp;</td>
+                            <td class="auto-style40" style="background-color: #00254A">
+                                <asp:HyperLink ID="HyperLink6" runat="server" ForeColor="White" NavigateUrl="~/Customer/Feedback.aspx" Style="text-decoration:none;">Feedback</asp:HyperLink>
+                            </td>
+                            <td style="background-color: #00254A" class="auto-style43">&nbsp;</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="auto-style37"><marquee style="color: #FFFFFF; background-color: #00254A">Project By:Vedika,Mrunmayi,Rashmi</marquee></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
